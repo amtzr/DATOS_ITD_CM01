@@ -1,0 +1,4 @@
+Modelo / Dataset,Muestras,RMSE (°C),MAE (°C),R²
+Modelo Original → Dataset Original (Test),345,1.2603,0.8462,0.9119
+Modelo Original → Dataset Sintético,1000,3.6422,2.9096,0.2525
+Modelo Sintético → Dataset Sintético,1000,1.7850,1.1880,0.8205
